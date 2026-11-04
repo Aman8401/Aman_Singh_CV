@@ -189,12 +189,7 @@ Built for the **Farmer Welfare and Agriculture Development Department (FWAD)**, 
 <img src="assets/sec-07.svg" width="100%" alt="07 GitHub Stats: activity & contributions"/>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aman8401&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=18&bg_color=0B0E1F&title_color=00E5FF&icon_color=A855F7&text_color=C9D1D9&ring_color=00E5FF" alt="GitHub stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=Aman8401&hide_border=true&border_radius=18&background=0B0E1F&ring=A855F7&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=5B6478&stroke=1E2238" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aman8401&bg_color=0B0E1F&color=9AA3B8&line=00E5FF&point=A855F7&area=true&area_color=3B82F6&hide_border=true&radius=18&title_color=F5F7FF" alt="Contribution graph"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Aman8401&hide_border=true&border_radius=18&background=0B0E1F&ring=A855F7&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=5B6478&stroke=1E2238" alt="GitHub contribution streak"/>
 </p>
 
 <br/>
